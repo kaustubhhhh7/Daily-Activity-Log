@@ -1595,3 +1595,5 @@
 
 ## 2026-12-14
 - Authentication verifies user identity.
+
+- Authorization defines access levels.
