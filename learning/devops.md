@@ -1635,3 +1635,5 @@
 
 ## 2026-12-22
 - Continuous Integration detects bugs early.
+
+- Continuous Deployment automates releases.
