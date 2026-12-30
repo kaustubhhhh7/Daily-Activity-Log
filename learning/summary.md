@@ -1675,3 +1675,5 @@
 
 ## 2026-12-30
 - Studied backend, automation, DevOps, and security.
+
+- Consistency beats intensity in learning.
